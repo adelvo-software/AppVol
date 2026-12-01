@@ -22,6 +22,16 @@ Signed & notarized. Requires macOS 14.2 or later, Apple Silicon or Intel. New ve
 - **Drag to reorder:** arrange apps in the order you like.
 - **Remembers your settings:** a level reapplies automatically the next time the app plays.
 
+## FAQ
+
+**An app doesn't show up in AppVol?**
+
+AppVol lists apps that are playing sound and are installed in the Applications folder (or ~/Applications). Apps started from Downloads or straight from an installer disk image are left out. Move the app into Applications and start it from there. Web apps show up under their browser (Safari, Chrome …). Hidden an app by accident? The eye icon at the top shows hidden apps again.
+
+**How do I quit or uninstall AppVol?**
+
+Click the AppVol icon in the menu bar, then the power icon at the top right of the panel. To uninstall, quit AppVol and drag it from Applications to the Trash. AppVol installs no driver and no background service, so nothing else is left behind.
+
 ## Part of the free Adelvo audio toolkit
 
 - [MixDesk X](https://github.com/adelvo-software/MixDeskX): software mixing desk and audio router
