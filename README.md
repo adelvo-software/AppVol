@@ -26,7 +26,7 @@ Signed & notarized. Requires macOS 14.2 or later, Apple Silicon or Intel. New ve
 
 **An app doesn't show up in AppVol?**
 
-AppVol lists apps that are playing sound and are installed in the Applications folder (or ~/Applications). Apps started from Downloads or straight from an installer disk image are left out. Move the app into Applications and start it from there. Web apps show up under their browser (Safari, Chrome …). Hidden an app by accident? The eye icon at the top shows hidden apps again.
+AppVol lists apps that are playing sound and are installed in the Applications folder (or ~/Applications). Apps started from Downloads or straight from an installer disk image are left out. Move the app into Applications and start it from there. iPhone and iPad apps from the App Store are recognized too (since 1.3.2). Web apps show up under their browser (Safari, Chrome …). Hidden an app by accident? The eye icon at the top shows hidden apps again.
 
 **How do I quit or uninstall AppVol?**
 
